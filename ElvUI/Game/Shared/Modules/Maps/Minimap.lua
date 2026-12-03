@@ -897,6 +897,7 @@ function M:Initialize()
 	end
 
 	Minimap.location = MinimapCluster:CreateFontString(nil, 'OVERLAY')
+	Minimap.location:FontTemplate() -- set a font now so Update_ZoneText can't fire fontless before ClusterLayout
 	Minimap.location:Point('TOP', Minimap, 0, -2)
 	Minimap.location:SetJustifyH('CENTER')
 	Minimap.location:SetJustifyV('MIDDLE')
